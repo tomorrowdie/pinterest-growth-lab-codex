@@ -1,0 +1,27 @@
+# Python / environment
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Optional large/generated files
+outputs/generated_images/*.png
+outputs/generated_images/*.jpg
+outputs/generated_images/*.jpeg
+outputs/generated_images/*.webp
+
+# Keep folder readme
+!outputs/generated_images/README_GENERATED_IMAGES.txt
