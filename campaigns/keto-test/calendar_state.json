@@ -1,0 +1,1625 @@
+{
+  "campaign_id": "keto-test",
+  "schema_version": 1,
+  "state_rule": "Calendar stores approved execution facts only. Previous job outputs are artifacts, not memory.",
+  "created_at": "2026-08-25T10:11:34+00:00",
+  "updated_at": "2026-08-25T10:11:48+00:00",
+  "weeks": [
+    {
+      "week_number": 1,
+      "month": "Month 1",
+      "theme": "Keto Breakfast",
+      "content_goal": "Save and click",
+      "suggested_angle": "Recipe / Keto Pinterest angle for Keto Breakfast",
+      "status": "complete",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": "20260825-keto-test-week-01-job-a",
+      "approved_pin_ids": [
+        "P001"
+      ],
+      "approved_metadata_path": "jobs/20260825-keto-test-week-01-job-a/outputs/approved_pin_metadata.csv",
+      "approved_asset_paths": [
+        "assets/approved/keto-test/week-01/P001.txt"
+      ],
+      "ready_to_publish": true,
+      "completed_at": "2026-08-25T10:11:48+00:00"
+    },
+    {
+      "week_number": 2,
+      "month": "Month 1",
+      "theme": "Easy Keto Lunch",
+      "content_goal": "Save and click",
+      "suggested_angle": "Recipe / Keto Pinterest angle for Easy Keto Lunch",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 3,
+      "month": "Month 1",
+      "theme": "Keto Meal Prep",
+      "content_goal": "Save and click",
+      "suggested_angle": "Recipe / Keto Pinterest angle for Keto Meal Prep",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 4,
+      "month": "Month 1",
+      "theme": "Keto Snacks",
+      "content_goal": "Save and click",
+      "suggested_angle": "Recipe / Keto Pinterest angle for Keto Snacks",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 5,
+      "month": "Month 2",
+      "theme": "Recipe / Keto Theme Week 05",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 5",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 6,
+      "month": "Month 2",
+      "theme": "Recipe / Keto Theme Week 06",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 6",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 7,
+      "month": "Month 2",
+      "theme": "Recipe / Keto Theme Week 07",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 7",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 8,
+      "month": "Month 2",
+      "theme": "Recipe / Keto Theme Week 08",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 8",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 9,
+      "month": "Month 3",
+      "theme": "Recipe / Keto Theme Week 09",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 9",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 10,
+      "month": "Month 3",
+      "theme": "Recipe / Keto Theme Week 10",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 10",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 11,
+      "month": "Month 3",
+      "theme": "Recipe / Keto Theme Week 11",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 11",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 12,
+      "month": "Month 3",
+      "theme": "Recipe / Keto Theme Week 12",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 12",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 13,
+      "month": "Month 3",
+      "theme": "Recipe / Keto Theme Week 13",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 13",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 14,
+      "month": "Month 4",
+      "theme": "Recipe / Keto Theme Week 14",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 14",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 15,
+      "month": "Month 4",
+      "theme": "Recipe / Keto Theme Week 15",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 15",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 16,
+      "month": "Month 4",
+      "theme": "Recipe / Keto Theme Week 16",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 16",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 17,
+      "month": "Month 4",
+      "theme": "Recipe / Keto Theme Week 17",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 17",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 18,
+      "month": "Month 5",
+      "theme": "Recipe / Keto Theme Week 18",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 18",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 19,
+      "month": "Month 5",
+      "theme": "Recipe / Keto Theme Week 19",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 19",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 20,
+      "month": "Month 5",
+      "theme": "Recipe / Keto Theme Week 20",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 20",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 21,
+      "month": "Month 5",
+      "theme": "Recipe / Keto Theme Week 21",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 21",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 22,
+      "month": "Month 5",
+      "theme": "Recipe / Keto Theme Week 22",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 22",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 23,
+      "month": "Month 6",
+      "theme": "Recipe / Keto Theme Week 23",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 23",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 24,
+      "month": "Month 6",
+      "theme": "Recipe / Keto Theme Week 24",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 24",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 25,
+      "month": "Month 6",
+      "theme": "Recipe / Keto Theme Week 25",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 25",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 26,
+      "month": "Month 6",
+      "theme": "Recipe / Keto Theme Week 26",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 26",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 27,
+      "month": "Month 7",
+      "theme": "Recipe / Keto Theme Week 27",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 27",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 28,
+      "month": "Month 7",
+      "theme": "Recipe / Keto Theme Week 28",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 28",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 29,
+      "month": "Month 7",
+      "theme": "Recipe / Keto Theme Week 29",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 29",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 30,
+      "month": "Month 7",
+      "theme": "Recipe / Keto Theme Week 30",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 30",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 31,
+      "month": "Month 8",
+      "theme": "Recipe / Keto Theme Week 31",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 31",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 32,
+      "month": "Month 8",
+      "theme": "Recipe / Keto Theme Week 32",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 32",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 33,
+      "month": "Month 8",
+      "theme": "Recipe / Keto Theme Week 33",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 33",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 34,
+      "month": "Month 8",
+      "theme": "Recipe / Keto Theme Week 34",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 34",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 35,
+      "month": "Month 8",
+      "theme": "Recipe / Keto Theme Week 35",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 35",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 36,
+      "month": "Month 9",
+      "theme": "Recipe / Keto Theme Week 36",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 36",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 37,
+      "month": "Month 9",
+      "theme": "Recipe / Keto Theme Week 37",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 37",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 38,
+      "month": "Month 9",
+      "theme": "Recipe / Keto Theme Week 38",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 38",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 39,
+      "month": "Month 9",
+      "theme": "Recipe / Keto Theme Week 39",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 39",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 40,
+      "month": "Month 10",
+      "theme": "Recipe / Keto Theme Week 40",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 40",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 41,
+      "month": "Month 10",
+      "theme": "Recipe / Keto Theme Week 41",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 41",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 42,
+      "month": "Month 10",
+      "theme": "Recipe / Keto Theme Week 42",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 42",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 43,
+      "month": "Month 10",
+      "theme": "Recipe / Keto Theme Week 43",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 43",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 44,
+      "month": "Month 11",
+      "theme": "Recipe / Keto Theme Week 44",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 44",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 45,
+      "month": "Month 11",
+      "theme": "Recipe / Keto Theme Week 45",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 45",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 46,
+      "month": "Month 11",
+      "theme": "Recipe / Keto Theme Week 46",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 46",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 47,
+      "month": "Month 11",
+      "theme": "Recipe / Keto Theme Week 47",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 47",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 48,
+      "month": "Month 11",
+      "theme": "Recipe / Keto Theme Week 48",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 48",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 49,
+      "month": "Month 12",
+      "theme": "Recipe / Keto Theme Week 49",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 49",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 50,
+      "month": "Month 12",
+      "theme": "Recipe / Keto Theme Week 50",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 50",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 51,
+      "month": "Month 12",
+      "theme": "Recipe / Keto Theme Week 51",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 51",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    },
+    {
+      "week_number": 52,
+      "month": "Month 12",
+      "theme": "Recipe / Keto Theme Week 52",
+      "content_goal": "Plan content angle",
+      "suggested_angle": "Planned Recipe / Keto theme for week 52",
+      "status": "planned",
+      "required_assets": {
+        "required": [
+          "3-5 Pinterest competitor URLs",
+          "3-5 matching screenshots",
+          "topic",
+          "target audience",
+          "goal / CTA",
+          "output language",
+          "hard constraints"
+        ],
+        "recommended": [
+          "original food images",
+          "target keywords",
+          "preferred visual style",
+          "landing page / offer"
+        ]
+      },
+      "source_job_id": null,
+      "approved_pin_ids": [],
+      "approved_metadata_path": null,
+      "approved_asset_paths": [],
+      "ready_to_publish": false,
+      "completed_at": null
+    }
+  ]
+}

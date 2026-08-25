@@ -1,0 +1,1 @@
+Mock approved asset bytes for duplicate-detection testing.

@@ -1,0 +1,8 @@
+{
+  "campaign_id": "keto-test",
+  "week_number": 1,
+  "theme": "Keto Breakfast",
+  "goal": "Save and click",
+  "suggested_angle": "Recipe / Keto Pinterest angle for Keto Breakfast",
+  "state_rule": "This file links the job to the selected week only. It must not contain prior job research, prompts, URLs, screenshots, or style."
+}

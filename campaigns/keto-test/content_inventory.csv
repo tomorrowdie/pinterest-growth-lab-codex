@@ -1,0 +1,2 @@
+asset_id,campaign_id,week_number,source_job_id,asset_path,topic,status,first_used_at,publication_url,hash
+P001,keto-test,1,20260825-keto-test-week-01-job-a,assets/approved/keto-test/week-01/P001.txt,Keto Breakfast,approved,2026-08-25T10:11:48+00:00,,431e1c352922953c44c2439ae15bb15a8388902f70de80679b69a1d340294463

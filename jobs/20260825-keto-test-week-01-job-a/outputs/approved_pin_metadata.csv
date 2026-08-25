@@ -1,0 +1,2 @@
+pin_id,image_file,status,pin_title,pin_description,hashtags,target_keyword,cta,landing_page,campaign_goal,notes
+P001,assets/approved/keto-test/week-01/P001.txt,approved,Keto Breakfast Ideas,Mock approved metadata for calendar write-back only.,#ketobreakfast,keto breakfast ideas,Save this idea,[Landing Page URL],save and click,Fixture output for stateless calendar architecture test.
