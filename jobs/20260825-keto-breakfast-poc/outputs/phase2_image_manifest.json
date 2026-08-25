@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "images": [
+    {
+      "pin_id": "KETO-POC-001",
+      "image_path": "jobs/20260825-keto-breakfast-poc/outputs/images/PIN001.png",
+      "title": "15 Keto Breakfast Ideas to Save",
+      "description": "Save this simple keto breakfast idea list for weekly meal planning. Clean practical low-carb breakfast inspiration for busy mornings without complicated prep.",
+      "cta": "Save this idea",
+      "primary_keyword": "keto breakfast ideas",
+      "secondary_keywords": "easy keto breakfast; low carb breakfast ideas; keto meal planning",
+      "hashtags": "#KetoBreakfast #KetoIdeas #LowCarbBreakfast #EasyKeto #MealPlanning",
+      "width": 1000,
+      "height": 1500,
+      "provider": "local_pillow",
+      "model": "local-pinterest-pin-renderer-v1"
+    },
+    {
+      "pin_id": "KETO-POC-002",
+      "image_path": "jobs/20260825-keto-breakfast-poc/outputs/images/PIN002.png",
+      "title": "Easy Keto Breakfast Ideas for Busy Mornings",
+      "description": "Simple keto breakfast inspiration built for busy mornings and easy weekly planning.",
+      "cta": "Save this idea",
+      "primary_keyword": "easy keto breakfast",
+      "secondary_keywords": "keto breakfast ideas; simple keto breakfast; quick keto breakfast",
+      "hashtags": "#KetoBreakfast #EasyKeto #BreakfastIdeas #LowCarbIdeas #SimpleRecipes",
+      "width": 1000,
+      "height": 1500,
+      "provider": "local_pillow",
+      "model": "local-pinterest-pin-renderer-v1"
+    },
+    {
+      "pin_id": "KETO-POC-003",
+      "image_path": "jobs/20260825-keto-breakfast-poc/outputs/images/PIN003.png",
+      "title": "What to Eat for Keto Breakfast This Week",
+      "description": "A beginner-friendly keto breakfast planning idea you can save and revisit during the week.",
+      "cta": "Get the recipe",
+      "primary_keyword": "keto breakfast meal plan",
+      "secondary_keywords": "beginner keto breakfast; keto breakfast list; keto meal planning",
+      "hashtags": "#KetoIdeas #KetoMealPlan #BreakfastIdeas #PinterestRecipes #MealPlanning",
+      "width": 1000,
+      "height": 1500,
+      "provider": "local_pillow",
+      "model": "local-pinterest-pin-renderer-v1"
+    },
+    {
+      "pin_id": "KETO-POC-004",
+      "image_path": "jobs/20260825-keto-breakfast-poc/outputs/images/PIN004.png",
+      "title": "Simple Low-Carb Breakfast Ideas",
+      "description": "Save this clean visual breakfast grid for simple low-carb meal planning inspiration.",
+      "cta": "Save this idea",
+      "primary_keyword": "low carb breakfast ideas",
+      "secondary_keywords": "simple keto breakfast; low carb breakfast; keto breakfast ideas",
+      "hashtags": "#LowCarbBreakfast #KetoBreakfast #LowCarbIdeas #SimpleRecipes #MealPlanning",
+      "width": 1000,
+      "height": 1500,
+      "provider": "local_pillow",
+      "model": "local-pinterest-pin-renderer-v1"
+    }
+  ],
+  "reference_image_path": "jobs/20260825-keto-breakfast-poc/inputs/screenshots/7d3a64e7123c656a766a38cfa536e36a.jpg"
+}

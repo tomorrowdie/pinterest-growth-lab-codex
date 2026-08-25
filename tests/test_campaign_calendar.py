@@ -33,6 +33,12 @@ class CampaignCalendarTests(unittest.TestCase):
         self.assertTrue((self.tmp / "campaigns" / "keto-test" / "content_inventory.csv").exists())
         self.assertEqual(state["weeks"][0]["theme"], "Keto Breakfast")
         self.assertEqual(state["weeks"][4]["month"], "Month 2")
+        self.assertIn("1 Pinterest reference URL", state["weeks"][0]["required_assets"]["required"])
+        self.assertNotIn("3-5 Pinterest competitor URLs", state["weeks"][0]["required_assets"]["required"])
+        with (self.tmp / "campaigns" / "keto-test" / "asset_requirements.csv").open(newline="", encoding="utf-8") as handle:
+            first_row = next(csv.DictReader(handle))
+        self.assertEqual(first_row["required_pinterest_urls"], "1 reference URL")
+        self.assertEqual(first_row["required_screenshots"], "1 matching screenshot only if Pinterest blocks visual access")
 
     def test_clean_job_creation_links_only_selected_week(self) -> None:
         campaign_calendar.init_campaign(self.tmp, "keto-test")

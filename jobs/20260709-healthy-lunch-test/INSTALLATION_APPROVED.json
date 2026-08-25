@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "approval_phrase": "installed",
+  "approved_at": "2026-07-09T00:00:00Z",
+  "system_prompt_path": "jobs/20260709-healthy-lunch-test/SYSTEM_PROMPT.md",
+  "system_prompt_marker_verified": true,
+  "marker": "[PINTEREST_SYSTEM_PROMPT_INSTALLED_V1]",
+  "test_fixture": true,
+  "note": "TEST FIXTURE — approval granted by the owner's PART 2 test instruction authorizing simulated interview answers; not a real client approval."
+}

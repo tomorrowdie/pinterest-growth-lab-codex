@@ -1,0 +1,4 @@
+# Add 1 current Pinterest reference URL for this job only.
+# Do not paste URLs from previous jobs unless the user explicitly supplies them again.
+
+Pinterest URL 1:

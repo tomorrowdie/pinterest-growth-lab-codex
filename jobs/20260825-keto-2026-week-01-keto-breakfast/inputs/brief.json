@@ -1,0 +1,33 @@
+{
+  "campaign_id": "keto-2026",
+  "week_number": 1,
+  "calendar_theme": "Keto Breakfast",
+  "mode": "running_job",
+  "phase": "intake_pending",
+  "received_from_user": {
+    "topic": "",
+    "target_audience": "",
+    "goal_desired_action": "",
+    "cta_preference": "",
+    "output_language": "English",
+    "pinterest_url": "",
+    "screenshots_attached_in_message": true
+  },
+  "default_recipe_keto_hard_constraints": [
+    "no guaranteed weight-loss claims",
+    "no medical claims",
+    "no treatment claims",
+    "no detox claims",
+    "no guaranteed health outcomes",
+    "nutrition/macros only when grounded in supplied facts"
+  ],
+  "missing_required_inputs": [
+    "topic",
+    "target_audience",
+    "goal_desired_action",
+    "cta_preference",
+    "1 Pinterest reference URL",
+    "1 matching screenshot only if Pinterest blocks visual analysis"
+  ],
+  "state_rule": "Use only this job's inputs plus global rules and the selected calendar week brief. Do not load previous job outputs, prompts, URLs, screenshots, metadata, image prompts, assets, or visual styles."
+}

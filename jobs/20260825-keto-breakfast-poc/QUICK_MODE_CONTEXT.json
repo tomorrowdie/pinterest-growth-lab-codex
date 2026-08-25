@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "mode": "running_job",
+  "quick_mode": true,
+  "approved_for_quick_mode": true,
+  "job_id": "20260825-keto-breakfast-poc",
+  "created_at": "2026-08-25T18:44:29.9759206+08:00",
+  "brief": "Run the Recipe/Keto Pinterest skill as a POC.",
+  "pinterest_reference_url": "https://www.pinterest.com/pin/684758318392288910/",
+  "recipe_keto_defaults": {
+    "phase": 1,
+    "topic": "keto breakfast",
+    "offer_type_assumption": "free informational recipe/content inspiration",
+    "audience_assumption": "US Pinterest viewers looking for simple keto or low-carb breakfast ideas",
+    "output_language": "English",
+    "pin_ratio": "2:3",
+    "review_cadence": "blueprint approval before batch generation",
+    "no_image_files_in_phase_1": true
+  },
+  "safe_assumptions": [
+    "Treat this as a Type A informational recipe/keto content POC unless the reference screenshot or destination evidence shows a specific product, branded service, or commercial entity.",
+    "Because keto can imply diet/health territory, avoid weight-loss, medical, detox, guarantee, and specific outcome claims.",
+    "No proof points, macro numbers, nutrition statistics, ingredient specifics, or destination-link facts are verified yet.",
+    "Pinterest visual access is required before classification; if the URL is blocked, use one matching screenshot of the same pin."
+  ],
+  "visual_access": {
+    "url_access_attempted": true,
+    "url_access_result": "blocked_403_forbidden",
+    "screenshot_required": true,
+    "screenshot_received": true,
+    "screenshot_path": "jobs/20260825-keto-breakfast-poc/inputs/screenshots/7d3a64e7123c656a766a38cfa536e36a.jpg",
+    "screenshot_received_at": "2026-08-25T18:47:06.9766926+08:00",
+    "screenshot_visual_summary": "Tall Pinterest infographic titled '15 Days of Keto Breakfast & Lunch Ideas' with a two-column day-by-day table of generic breakfast and lunch meal ideas, plus food photography. No visible brand, product, price, shop CTA, or specific commercial entity."
+  },
+  "source_urls": [
+    "https://www.pinterest.com/pin/684758318392288910/"
+  ]
+}

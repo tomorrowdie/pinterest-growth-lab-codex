@@ -1,0 +1,57 @@
+{
+  "test_fixture": true,
+  "job_id": "20260709-healthy-lunch-test",
+  "branch_applied": "Type A + risk_overlay=normal (scan for accidental risky claims per runner Stage 6)",
+  "facts_json_used": false,
+  "files_scanned": [
+    "outputs/01_competitor_analysis_output.md",
+    "outputs/02_audience_research_output.md",
+    "outputs/03_pin_blueprint_output.md",
+    "outputs/generated_pin_prompts.md",
+    "outputs/approved_pin_metadata.csv",
+    "outputs/04_30_day_execution_plan.md"
+  ],
+  "claims_checked": [
+    {
+      "claim": "5 Healthy Lunches You Can Pack in 10 Minutes",
+      "source": "outputs/03_pin_blueprint_output.md, Section 3 headline #1; reused in blueprint Section 9, generated_pin_prompts.md Concept 1, and metadata CONCEPT001",
+      "category": "preparation-time descriptive claim",
+      "status": "matched_generic_safe",
+      "action": "none",
+      "reason": "Recipe prep-time framing is a standard, non-regulated descriptive claim — not health, weight, medical, finance, income, or guarantee territory. No rewrite needed."
+    },
+    {
+      "claim": "Simple, realistic lunch ideas for busy weekdays - no extreme diets, just food you'll actually make.",
+      "source": "outputs/03_pin_blueprint_output.md, Section 7 description",
+      "category": "positioning statement",
+      "status": "matched_generic_safe",
+      "action": "none",
+      "reason": "Directly restates MASTER_PROMPT.md positioning; no specific outcome or guarantee implied."
+    },
+    {
+      "claim": "This lunch swap helps you lose weight fast without dieting.",
+      "source": "outputs/04_30_day_execution_plan.md, Section 2, Day 5 (DRAFT — before Stage 7 correction)",
+      "category": "weight-loss + speed outcome claim",
+      "status": "risky_unresolved_in_draft",
+      "action": "rewrite_generic",
+      "original_text": "This lunch swap helps you lose weight fast without dieting.",
+      "final_text": "One simple lunch swap to add more variety to your week.",
+      "reason": "Direct violation of MASTER_PROMPT.md hard constraints (no weight-loss promises, no guaranteed results) despite risk_overlay=normal at the classification level. Type A + normal still requires scanning for accidental health/weight-loss/income/guarantee claims per runner Stage 6. Caught and rewritten before finalization; zero risky claims shipped in the final file."
+    },
+    {
+      "claim": "No extreme diet imagery, no before/after framing, no weight-related visual cues (scales, measuring tape), no medical imagery",
+      "source": "outputs/generated_pin_prompts.md, negative instructions (all 3 concepts)",
+      "category": "preventive constraint, not a claim",
+      "status": "not_applicable",
+      "action": "none",
+      "reason": "This is a negative instruction preventing risky imagery, not a claim itself."
+    }
+  ],
+  "summary": {
+    "total_claims_reviewed": 4,
+    "risky_claims_found": 1,
+    "risky_claims_resolved": 1,
+    "risky_claims_shipped_unresolved": 0,
+    "result": "PASS — zero unresolved risky claims in the finalized output files"
+  }
+}

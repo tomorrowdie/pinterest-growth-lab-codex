@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "test_fixture": true,
+  "mode": "running_job",
+  "job_type": "A",
+  "risk_overlay": "normal",
+  "gating_action": "proceed",
+  "missing_assets": [],
+  "confidence": 0.55,
+  "signals": [
+    "all 3 retrievable titles are generic informational recipe/meal topics with no brand, pricing, or shop-now language",
+    "no destination/outbound link domain was inspectable for ANY pin (login wall / partial page render) — commercial-destination signal could not be checked",
+    "no pin images were inspectable except a partial hint of a spaghetti plate on pin 3",
+    "topic-genericness signal: every title works with any brand removed and nothing is lost"
+  ],
+  "detected_entity": null,
+  "evidence_limitations": {
+    "urls_fully_inspectable": false,
+    "what_was_available": "page <title> text only, via WebFetch; Pinterest served login-wall/partial pages",
+    "what_was_not_available": "pin descriptions, board names, full image content, destination/outbound link domains",
+    "consequence": "this is a TOPIC-LEVEL provisional classification, not a fully verified URL classification; confidence lowered accordingly; destination domains were NOT verified as non-commercial",
+    "rule_applied": "owner test instruction 2026-07-09: provisional Type A when no product/service/commercial signal is found in available evidence; do not hallucinate hidden destination links"
+  },
+  "pins_analyzed": [
+    {
+      "url": "https://www.pinterest.com/pin/14847873768086105/",
+      "individual_type": "A",
+      "reason": "Title '9 Healthy Lunch Box Ideas' is generic informational content. Login wall blocked description, image, and destination link — provisional call on title evidence only."
+    },
+    {
+      "url": "https://www.pinterest.com/pin/389842911516054900/",
+      "individual_type": "A",
+      "reason": "Title 'High protein meals easy to make | Easy lunch with eggs...' is generic informational content. Partial page render — no description, image, or destination link available; provisional call on title evidence only."
+    },
+    {
+      "url": "https://www.pinterest.com/pin/1093741459776461407/",
+      "individual_type": "A",
+      "reason": "Title 'Recipes from around the united states | ... Plate of spaghetti' is generic informational recipe content (note: off-topic vs 'healthy lunch' but still Type A). Partial render showed a spaghetti plate; no destination link available; provisional call."
+    }
+  ]
+}

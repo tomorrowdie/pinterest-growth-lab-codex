@@ -94,8 +94,8 @@ def month_for_week(week_number: int) -> str:
 def default_required_assets() -> dict[str, Any]:
     return {
         "required": [
-            "3-5 Pinterest competitor URLs",
-            "3-5 matching screenshots",
+            "1 Pinterest reference URL",
+            "1 matching screenshot only if Pinterest blocks visual access",
             "topic",
             "target audience",
             "goal / CTA",
@@ -190,8 +190,8 @@ def write_asset_requirements(path: Path, state: dict[str, Any]) -> None:
                     "campaign_id": state["campaign_id"],
                     "week_number": week["week_number"],
                     "theme": week["theme"],
-                    "required_pinterest_urls": "3-5 competitor URLs",
-                    "required_screenshots": "3-5 matching screenshots",
+                    "required_pinterest_urls": "1 reference URL",
+                    "required_screenshots": "1 matching screenshot only if Pinterest blocks visual access",
                     "required_topic": week["theme"],
                     "required_audience": "provided by current job brief",
                     "required_goal": week["content_goal"],

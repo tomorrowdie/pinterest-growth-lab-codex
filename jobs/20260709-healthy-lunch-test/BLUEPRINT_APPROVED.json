@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "approval_phrase": "approved",
+  "approved_at": "2026-07-09T00:00:00Z",
+  "blueprint_path": "jobs/20260709-healthy-lunch-test/blueprint.md",
+  "classification_path": "jobs/20260709-healthy-lunch-test/classification.json",
+  "test_fixture": true,
+  "note": "TEST FIXTURE — approval granted by the owner's Phase 1 test instruction authorizing the generation run for this fixture job; not a real client approval."
+}

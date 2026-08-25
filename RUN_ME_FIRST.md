@@ -1,92 +1,105 @@
 # Run Me First
 
-Students only need to do 3 things.
+> Updated 2026-08-25: Recipe/Keto Phase 1 now defaults to Quick Mode. You can
+> start a practical test with 1 Pinterest reference URL. Master/System
+> interviews are optional Guided Mode, not a required blocker.
 
-## Step 1 — Add 3-5 Images
+This project uses stateless job workspaces under `jobs/<job_id>/`. Job knowledge
+must stay inside the active job folder. The legacy root `outputs/` folder should
+not be used for new generation.
 
-Put 3-5 Pinterest competitor images into:
+## 1. Quick Mode start
 
-`inputs/pin_images/`
-
-Rename them:
-
-```text
-PIN001.jpg
-PIN002.jpg
-PIN003.jpg
-PIN004.jpg
-PIN005.jpg
-```
-
-中文说明：
-
-把 3-5 张 Pinterest 竞品图放进 `inputs/pin_images/`，并改名为 `PIN001.jpg`、`PIN002.jpg` 这样的格式。
-
-## Step 2 — Fill 3-5 Matching URLs
-
-Open:
-
-`inputs/pin_records.csv`
-
-Fill the matching Pinterest URL for each image.
-
-Rule:
-
-`1 image = 1 Pinterest URL = 1 pin record`
-
-Minimum:
-
-- 3 valid records
-
-Recommended:
-
-- 5 valid records
-
-中文说明：
-
-打开 `inputs/pin_records.csv`，给每张图片填写对应的 Pinterest URL。每一张图片必须对应一条链接。
-
-## Step 3 — Copy The Final Prompt Into Codex
-
-Open:
-
-`FINAL_STUDENT_CODEX_PROMPT.md`
-
-Copy the full prompt and paste it into Codex.
-
-Codex will:
-
-1. Validate your records
-2. Ask setup questions
-3. Generate reports
-4. Generate Pinterest images
-5. Stop for image approval
-6. Continue only after approval
-
-中文说明：
-
-打开 `FINAL_STUDENT_CODEX_PROMPT.md`，复制里面的完整提示词，粘贴到 Codex。Codex 会先检查输入，再提问，然后生成报告和图片。图片必须经过你确认后，才会继续生成 metadata、30 天计划和 52 周日历。
-
-## Workflow
+For a Recipe/Keto test, provide:
 
 ```text
-Add images + URLs
-↓
-Run Codex
-↓
-Validate records
-↓
-Answer setup questions
-↓
-Generate reports
-↓
-Generate Pinterest images
-↓
-Approve images
-↓
-Generate title, description, hashtags
-↓
-Create 30-day plan
-↓
-Update 52-week calendar
+start a new Recipe/Keto pin job
+Topic: Keto Breakfast
+Pinterest URL: https://www.pinterest.com/pin/...
+Output language: English
 ```
+
+What happens:
+
+1. The agent creates `jobs/<job_id>/` and records it in `jobs/_active_job.txt`.
+2. The single Pinterest URL becomes the job's reference source.
+3. If Pinterest blocks useful visual analysis, the agent asks for 1 matching
+   screenshot for that same URL.
+4. The agent auto-generates:
+   - `jobs/<job_id>/MASTER_PROMPT.md`
+   - `jobs/<job_id>/SYSTEM_PROMPT.md`
+   - `jobs/<job_id>/QUICK_MODE_CONTEXT.json`
+5. The job continues to classification, blueprint, approval, generation runner,
+   and claim check.
+
+You do not need to reply `installed` in Quick Mode.
+
+## 2. Guided Mode
+
+If you want a slower setup interview, explicitly say:
+
+```text
+start a new Recipe/Keto pin job in Guided Mode
+```
+
+Guided Mode still runs the Master Prompt and System Prompt interviews. In that
+mode, the agent writes `SYSTEM_PROMPT.md`, verifies the final marker line, asks
+you to reply exactly `installed`, and saves
+`jobs/<job_id>/INSTALLATION_APPROVED.json`.
+
+## 3. Input rule
+
+Recipe/Keto Phase 1 minimum:
+
+- Required: 1 Pinterest reference URL
+- Required only if blocked: 1 matching screenshot for that URL
+- Recommended: topic, target audience, goal or desired action, CTA preference,
+  output language
+- Optional: destination URL, brand voice, ingredient limits, nutrition facts,
+  visual preferences
+
+The workflow generates 3-4 distinct pin variations from the single reference
+direction. Variations should differ in headline, layout/composition, hierarchy,
+CTA emphasis, and image concept.
+
+## 4. Type A vs Type B
+
+- Type A: informational recipes, meal ideas, tips, how-to content. These can
+  proceed after blueprint approval.
+- Type B: a specific product, service, brand, business, course, app, or offer.
+  These require `facts.json` and grounding assets before generation.
+
+For Recipe/Keto, claim-sensitive language still matters. Do not invent medical
+benefits, guaranteed weight loss, exact macros, or nutrition numbers unless the
+job provides them as facts.
+
+## 5. Generation
+
+After classification and blueprint approval, `prompts/00_run_job.md` writes only
+inside:
+
+```text
+jobs/<job_id>/outputs/
+```
+
+Phase 1 produces:
+
+- competitor/reference analysis
+- audience analysis
+- 3-4 pin concepts and copy variations
+- image concepts/prompts for later Phase 2
+- metadata
+- planning output
+- claim-check report
+
+Phase 1 does not generate PNG files.
+
+## 6. Troubleshooting
+
+| Symptom | Meaning | What to do |
+|---|---|---|
+| Agent asks for a Pinterest URL | Quick Mode minimum input is missing | Provide 1 Pinterest reference URL |
+| Agent asks for a screenshot | Pinterest blocked useful visual analysis | Provide 1 matching screenshot for the same URL |
+| Agent asks for `facts.json` | The job was classified as Type B | Provide requested grounding assets or narrow the job back to informational Recipe/Keto |
+| Agent will not batch-generate | Blueprint is not approved | Review `blueprint.md` and approve if acceptable |
+| Files appear in root `outputs/` | Legacy output path was used | Treat it as a bug; new work belongs in `jobs/<job_id>/outputs/` |

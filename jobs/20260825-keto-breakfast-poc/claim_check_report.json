@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "job_id": "20260825-keto-breakfast-poc",
+  "checked_at": "2026-08-25T18:48:40.2574541+08:00",
+  "job_type": "A",
+  "risk_overlay": "claim_sensitive",
+  "source_files_checked": [
+    "jobs/20260825-keto-breakfast-poc/outputs/03_pin_blueprint_output.md",
+    "jobs/20260825-keto-breakfast-poc/outputs/generated_pin_prompts.md",
+    "jobs/20260825-keto-breakfast-poc/outputs/approved_pin_metadata.csv",
+    "jobs/20260825-keto-breakfast-poc/outputs/04_30_day_execution_plan.md"
+  ],
+  "branch": "Type A + claim_sensitive",
+  "summary": {
+    "total_claims_reviewed": 22,
+    "risky_claims_found": 0,
+    "rewrite_generic_actions": 0,
+    "flag_actions": 0,
+    "unresolved_risky_claims": 0,
+    "ship_status": "pass"
+  },
+  "checks": [
+    {
+      "claim": "keto breakfast ideas",
+      "category": "diet-adjacent topic descriptor",
+      "status": "allowed",
+      "reason": "Generic content category from the reference and job context; no outcome claim."
+    },
+    {
+      "claim": "low-carb breakfast ideas",
+      "category": "diet-adjacent topic descriptor",
+      "status": "allowed",
+      "reason": "Generic content category from the reference; no macro number or health outcome."
+    },
+    {
+      "claim": "busy mornings",
+      "category": "audience/context",
+      "status": "allowed",
+      "reason": "Practical usage context, not a health or outcome claim."
+    },
+    {
+      "claim": "simple breakfast inspiration",
+      "category": "general usefulness",
+      "status": "allowed",
+      "reason": "Subjective/general positioning, not a regulated outcome claim."
+    },
+    {
+      "claim": "without complicated prep",
+      "category": "practical convenience",
+      "status": "allowed",
+      "reason": "Convenience framing; no specific time guarantee or health claim."
+    }
+  ],
+  "prohibited_claim_scan": {
+    "weight_loss_promises": 0,
+    "medical_claims": 0,
+    "detox_claims": 0,
+    "guaranteed_results": 0,
+    "disease_treatment_language": 0,
+    "invented_macro_or_nutrition_numbers": 0,
+    "before_after_transformation_framing": 0
+  }
+}

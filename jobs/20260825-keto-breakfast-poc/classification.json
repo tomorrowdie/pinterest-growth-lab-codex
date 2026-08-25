@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "mode": "running_job",
+  "job_type": "A",
+  "risk_overlay": "claim_sensitive",
+  "gating_action": "flag_for_review",
+  "missing_assets": [],
+  "confidence": 0.86,
+  "signals": [
+    "screenshot is a generic informational meal-plan infographic titled '15 Days of Keto Breakfast & Lunch Ideas'",
+    "visible content lists recipe and meal ideas only; no brand name, product SKU, price, shop-now language, or commercial service offer is visible",
+    "image subject is prepared food and meal-plan table content, not a specific identifiable product or service",
+    "Pinterest destination link/domain remains inaccessible because the URL returned 403 Forbidden, so commercial-destination evidence could not be verified",
+    "keto, low carb, and healthy are diet/health-adjacent terms, so risk_overlay is claim_sensitive even though the job type is informational"
+  ],
+  "detected_entity": null,
+  "evidence_limitations": {
+    "pinterest_url_fully_inspectable": false,
+    "url_access_result": "403 Forbidden",
+    "screenshot_available": true,
+    "destination_domain_verified": false,
+    "consequence": "classification is based on the supplied screenshot plus the reference URL; if the hidden destination is later found to be a product listing, shop, branded service, or other commercial entity, the job must be reclassified as Type B."
+  },
+  "pins_analyzed": [
+    {
+      "url": "https://www.pinterest.com/pin/684758318392288910/",
+      "individual_type": "A",
+      "reason": "The supplied screenshot shows a generic keto breakfast/lunch ideas infographic. No product, brand, price, service, or commercial CTA is visible. Diet-related wording makes the job claim-sensitive, so generation must avoid specific health or weight-loss outcome claims."
+    }
+  ]
+}
